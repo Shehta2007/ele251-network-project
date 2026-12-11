@@ -14,6 +14,8 @@ University team project for the ELE 251 (Computer Networks) course, built in Cis
 - `Workshops_Building_Report.pdf` - Workshops building report: device naming, VLAN and IP plan, the four floors, the inter-floor link and the verification steps.
 - `College_Building_Report.pdf` - College building report: College 1, College 2, the three-building interconnect and the routing design.
 
+Both reports are written in Arabic, with the technical terms (device names, interfaces, IP addresses and IOS commands) kept in English.
+
 Open the `.pkt` file in Cisco Packet Tracer to see the topology and the configurations. The `.pkt` format can only be read by Packet Tracer itself.
 
 ## Team
